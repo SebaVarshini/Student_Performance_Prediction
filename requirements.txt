@@ -1,5 +1,4 @@
-
-streamlit
+flask
 numpy
 pandas
 matplotlib
